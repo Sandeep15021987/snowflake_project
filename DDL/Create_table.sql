@@ -10,7 +10,7 @@ VALUES
 (101, 'Rahul', 'Delhi', CURRENT_TIMESTAMP()),
 (102, 'Amit',  'Mumbai', CURRENT_TIMESTAMP());
 
-=======Create targeet table =======
+
 CREATE OR REPLACE TABLE DIM_CUSTOMER_TT (
     CUSTOMER_SK     NUMBER AUTOINCREMENT,
     CUSTOMER_ID     NUMBER,
@@ -32,3 +32,4 @@ INSERT INTO DIM_CUSTOMER_TT (CUSTOMER_ID,
 VALUES
 (101, 'Rahul', 'Delhi', CURRENT_TIMESTAMP(),null,'y'),
 (102, 'Amit',  'Mumbai', CURRENT_TIMESTAMP(),null,'y');
+https://scg-app.ope.apps.renault.com/
